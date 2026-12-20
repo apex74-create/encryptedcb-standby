@@ -1,7 +1,7 @@
 {
   "property": "encryptedcb.com",
   "builtFromSha": "8fb0bad03918ba437f6823146d4edf603deac9ce",
-  "builtAt": "2026-12-20T01:53:17.871Z",
+  "builtAt": "2026-12-20T08:28:13.033Z",
   "routes": {
     "/": {
       "status": 200,
