@@ -1,7 +1,7 @@
 {
   "property": "encryptedcb.com",
-  "builtFromSha": "230d919e8212d71f195e81177cd50af32352cf7a",
-  "builtAt": "2026-12-21T04:53:08.734Z",
+  "builtFromSha": "57cc77493b8e1ca5e9dcc107a2751408e6f89af5",
+  "builtAt": "2026-12-21T05:30:14.329Z",
   "routes": {
     "/": {
       "status": 200,
@@ -9,7 +9,7 @@
     },
     "/cb": {
       "status": 200,
-      "bytes": 41454
+      "bytes": 42117
     },
     "/cb-welcome": {
       "status": 200,
